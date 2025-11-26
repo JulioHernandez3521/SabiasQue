@@ -445,7 +445,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "mx.uveg.aruiz.Reto-3---Sabias-Que";
+				PRODUCT_BUNDLE_IDENTIFIER = "mx.uveg.julio.Reto-3---Sabias-Que";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -461,7 +461,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "mx.uveg.aruiz.Reto-3---Sabias-Que";
+				PRODUCT_BUNDLE_IDENTIFIER = "mx.uveg.julio.Reto-3---Sabias-Que";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
